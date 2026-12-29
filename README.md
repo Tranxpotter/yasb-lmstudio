@@ -60,7 +60,8 @@ All other options are in the `Settings` component at the top of `widget/LmStudio
 | `catalogTimeout` / `requestTimeout` / `statusTimeout` | 4000 / 8000 / 5000 ms | give-up times |
 | `loadContextLength` | 0 | context length sent on Load; 0 = LM Studio default |
 | `gpuIndex` / `gpuInterval` | 0 / 2000 | GpuMonitor card and refresh |
-| `icon`, `iconSize`, `showGpu`, `tooltip`, `hotkey` | | bar options |
+| `icon`, `iconSize`, `tooltip`, `hotkey` | | bar options |
+| `showGpu` | `true` | show GPU usage: bar label suffix and popup GPU strip |
 | `label` / `alternateLabel` | `"{loaded} {state}"` / `"{loaded}/{total} · {stateText}"` | placeholders: `{loaded} {state} {stateText} {queued} {total} {gpu} {vram} {vramPct} {temp} {power}` |
 | `popupWidth`, `maxListHeight` | 480, 440 | popup geometry |
 | colors, fonts, radii | theme | follow `bar.theme` |
