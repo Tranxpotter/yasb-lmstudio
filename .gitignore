@@ -1,0 +1,5 @@
+*.log
+config/widgets/
+test/bin/
+test/shots/
+__pycache__/

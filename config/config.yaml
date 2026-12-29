@@ -1,0 +1,21 @@
+# YASB dev/test config for the LmStudio widget (YASB_CONFIG_HOME).
+
+update_check: false
+theme: yasb
+bars:
+  yasb-bar:
+    layout: bar
+    screens:
+      - '*'
+    edge: top
+    thickness: 40
+    always_on_top: true
+    hide_on_fullscreen: false
+    auto_hide: never
+    reserve_space: true
+    backdrop: false
+    widgets:
+      left:
+        - LmStudio
+      center:
+        - Clock
