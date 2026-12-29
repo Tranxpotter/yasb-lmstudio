@@ -17,7 +17,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 FIXTURE = HERE / "fixtures" / "catalog.json"
-DEFAULT_LOADED = ["qwen/qwen3.8-27b"]
+DEFAULT_LOADED = ["solstice/solstice-8b"]
 
 
 class State:

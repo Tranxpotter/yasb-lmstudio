@@ -2,18 +2,18 @@
   "models": [
     {
       "type": "llm",
-      "publisher": "unsloth",
-      "key": "qwen4-35b-a3b",
-      "display_name": "Qwen4 35B A3B UD",
-      "architecture": "qwen4exp",
+      "publisher": "lumen",
+      "key": "lumen/lumen-14b-instruct",
+      "display_name": "Lumen 14B Instruct",
+      "architecture": "lumen",
       "quantization": {
         "name": "Q4_K_M",
         "bits_per_weight": 4
       },
-      "size_bytes": 36970891808,
-      "params_string": "256x23B",
+      "size_bytes": 9123456789,
+      "params_string": "14B",
       "loaded_instances": [],
-      "max_context_length": 1048576,
+      "max_context_length": 131072,
       "format": "gguf",
       "capabilities": {
         "vision": true,
@@ -30,22 +30,22 @@
     },
     {
       "type": "llm",
-      "publisher": "qwen",
-      "key": "qwen/qwen3.8-27b",
-      "display_name": "Qwen3.8 27B",
-      "architecture": "qwen35",
+      "publisher": "solstice",
+      "key": "solstice/solstice-8b",
+      "display_name": "Solstice 8B",
+      "architecture": "solstice",
       "quantization": {
         "name": "Q4_K_M",
         "bits_per_weight": 4
       },
-      "size_bytes": 17742040464,
-      "params_string": "27B",
+      "size_bytes": 5234567890,
+      "params_string": "8B",
       "loaded_instances": [
         {
-          "id": "qwen/qwen3.8-27b",
+          "id": "solstice/solstice-8b",
           "engine": "llama.cpp",
           "config": {
-            "context_length": 128000,
+            "context_length": 65536,
             "eval_batch_size": 2048,
             "physical_batch_size": 512,
             "parallel": 4,
@@ -63,7 +63,7 @@
           }
         }
       ],
-      "max_context_length": 262144,
+      "max_context_length": 131072,
       "format": "gguf",
       "capabilities": {
         "vision": true,
@@ -73,30 +73,30 @@
             "off",
             "low",
             "medium",
-            "xhigh",
+            "high",
             "on"
           ],
-          "default": "xhigh"
+          "default": "high"
         }
       },
       "description": null,
       "variants": [
-        "qwen/qwen3.8-27b@q4_k_m"
+        "solstice/solstice-8b@q4_k_m"
       ],
-      "selected_variant": "qwen/qwen3.8-27b@q4_k_m"
+      "selected_variant": "solstice/solstice-8b@q4_k_m"
     },
     {
       "type": "llm",
-      "publisher": "google",
-      "key": "google/gemma-4-31b-qat",
-      "display_name": "Gemma 4 31B QAT",
-      "architecture": "gemma4",
+      "publisher": "cobalt",
+      "key": "cobalt/cobalt-30b-vision",
+      "display_name": "Cobalt 30B Vision",
+      "architecture": "cobalt",
       "quantization": {
         "name": "Q4_0",
         "bits_per_weight": 4
       },
-      "size_bytes": 18851799617,
-      "params_string": "31B",
+      "size_bytes": 18456789012,
+      "params_string": "30B",
       "loaded_instances": [],
       "max_context_length": 262144,
       "format": "gguf",
@@ -113,22 +113,22 @@
       },
       "description": null,
       "variants": [
-        "google/gemma-4-31b-qat@q4_0"
+        "cobalt/cobalt-30b-vision@q4_0"
       ],
-      "selected_variant": "google/gemma-4-31b-qat@q4_0"
+      "selected_variant": "cobalt/cobalt-30b-vision@q4_0"
     },
     {
       "type": "llm",
-      "publisher": "unsloth",
-      "key": "qwen3-30b-a3b-instruct-2507",
-      "display_name": "Qwen3 30B A3B Instruct 2507",
-      "architecture": "qwen3moe",
+      "publisher": "lumen",
+      "key": "lumen/lumen-moe-24b-a3b",
+      "display_name": "Lumen MoE 24B A3B Instruct",
+      "architecture": "lumenmoe",
       "quantization": {
         "name": "Q4_K_S",
         "bits_per_weight": 4
       },
-      "size_bytes": 17456009632,
-      "params_string": "30B-A3B",
+      "size_bytes": 14567890123,
+      "params_string": "24B-A3B",
       "loaded_instances": [],
       "max_context_length": 262144,
       "format": "gguf",
@@ -140,18 +140,18 @@
     },
     {
       "type": "llm",
-      "publisher": "google",
-      "key": "google/gemma-4-12b-qat",
-      "display_name": "Gemma 4 12B QAT",
-      "architecture": "gemma4",
+      "publisher": "cobalt",
+      "key": "cobalt/cobalt-4b",
+      "display_name": "Cobalt 4B",
+      "architecture": "cobalt",
       "quantization": {
         "name": "Q4_0",
         "bits_per_weight": 4
       },
-      "size_bytes": 7151066820,
-      "params_string": "12B",
+      "size_bytes": 2345678901,
+      "params_string": "4B",
       "loaded_instances": [],
-      "max_context_length": 262144,
+      "max_context_length": 131072,
       "format": "gguf",
       "capabilities": {
         "vision": true,
@@ -166,22 +166,22 @@
       },
       "description": null,
       "variants": [
-        "google/gemma-4-12b-qat@q4_0"
+        "cobalt/cobalt-4b@q4_0"
       ],
-      "selected_variant": "google/gemma-4-12b-qat@q4_0"
+      "selected_variant": "cobalt/cobalt-4b@q4_0"
     },
     {
       "type": "llm",
-      "publisher": "qwen",
-      "key": "qwen/qwen3-coder-30b",
-      "display_name": "Qwen3 Coder 30B",
-      "architecture": "qwen3moe",
+      "publisher": "veridian",
+      "key": "veridian/veridian-coder-18b",
+      "display_name": "Veridian Coder 18B",
+      "architecture": "veridianmoe",
       "quantization": {
         "name": "Q4_K_M",
         "bits_per_weight": 4
       },
-      "size_bytes": 18632365388,
-      "params_string": "30B-A3B",
+      "size_bytes": 11234567890,
+      "params_string": "18B-A3B",
       "loaded_instances": [],
       "max_context_length": 262144,
       "format": "gguf",
@@ -191,22 +191,22 @@
       },
       "description": null,
       "variants": [
-        "qwen/qwen3-coder-30b@q4_k_m"
+        "veridian/veridian-coder-18b@q4_k_m"
       ],
-      "selected_variant": "qwen/qwen3-coder-30b@q4_k_m"
+      "selected_variant": "veridian/veridian-coder-18b@q4_k_m"
     },
     {
       "type": "llm",
-      "publisher": "mistralai",
-      "key": "mistralai/mistral-7b-instruct-v0.3",
-      "display_name": "Mistral 7B Instruct v0.3",
-      "architecture": "llama",
+      "publisher": "veridian",
+      "key": "veridian/veridian-chat-2b",
+      "display_name": "Veridian Chat 2B",
+      "architecture": "veridian",
       "quantization": {
         "name": "Q4_K_M",
         "bits_per_weight": 4
       },
-      "size_bytes": 4372833604,
-      "params_string": "7B",
+      "size_bytes": 1456789012,
+      "params_string": "2B",
       "loaded_instances": [],
       "max_context_length": 32768,
       "format": "gguf",
@@ -216,114 +216,50 @@
       },
       "description": null,
       "variants": [
-        "mistralai/mistral-7b-instruct-v0.3@q4_k_m"
+        "veridian/veridian-chat-2b@q4_k_m"
       ],
-      "selected_variant": "mistralai/mistral-7b-instruct-v0.3@q4_k_m"
+      "selected_variant": "veridian/veridian-chat-2b@q4_k_m"
     },
     {
       "type": "embedding",
-      "publisher": "mixedbread-ai",
-      "key": "text-embedding-mxbai-embed-large-v1",
-      "display_name": "Mxbai Embed Large v1",
+      "publisher": "embedco",
+      "key": "embedco/text-embed-base",
+      "display_name": "Embed Base",
       "quantization": {
         "name": "F16",
         "bits_per_weight": 16
       },
-      "size_bytes": 669604389,
-      "params_string": "335M",
+      "size_bytes": 456789012,
+      "params_string": "270M",
       "loaded_instances": [],
       "max_context_length": 512,
       "format": "gguf"
     },
     {
       "type": "embedding",
-      "publisher": "ggml-org",
-      "key": "text-embedding-embeddinggemma-300m",
-      "display_name": "Embeddinggemma 300M",
+      "publisher": "embedco",
+      "key": "embedco/text-embed-mini",
+      "display_name": "Embed Mini",
       "quantization": {
         "name": "Q8_0",
         "bits_per_weight": 8
       },
-      "size_bytes": 333590944,
-      "params_string": "300M",
+      "size_bytes": 123456789,
+      "params_string": "120M",
       "loaded_instances": [],
       "max_context_length": 2048,
       "format": "gguf"
     },
     {
-      "type": "llm",
-      "publisher": "google",
-      "key": "google/gemma-4-31b",
-      "display_name": "Gemma 4 31B",
-      "architecture": "gemma4",
-      "quantization": {
-        "name": "Q4_K_M",
-        "bits_per_weight": 4
-      },
-      "size_bytes": 19887882864,
-      "params_string": "31B",
-      "loaded_instances": [],
-      "max_context_length": 262144,
-      "format": "gguf",
-      "capabilities": {
-        "vision": true,
-        "trained_for_tool_use": true,
-        "reasoning": {
-          "allowed_options": [
-            "off",
-            "on"
-          ],
-          "default": "on"
-        }
-      },
-      "description": null,
-      "variants": [
-        "google/gemma-4-31b@q4_k_m"
-      ],
-      "selected_variant": "google/gemma-4-31b@q4_k_m"
-    },
-    {
-      "type": "llm",
-      "publisher": "qwen",
-      "key": "qwen/qwen3.6-35b-a3b",
-      "display_name": "Qwen3.6 35B A3B",
-      "architecture": "qwen35moe",
-      "quantization": {
-        "name": "Q4_K_M",
-        "bits_per_weight": 4
-      },
-      "size_bytes": 22069769172,
-      "params_string": "35B-A3B",
-      "loaded_instances": [],
-      "max_context_length": 262144,
-      "format": "gguf",
-      "capabilities": {
-        "vision": true,
-        "trained_for_tool_use": true,
-        "reasoning": {
-          "allowed_options": [
-            "off",
-            "on"
-          ],
-          "default": "on"
-        }
-      },
-      "description": null,
-      "variants": [
-        "qwen/qwen3.6-35b-a3b@q4_k_m"
-      ],
-      "selected_variant": "qwen/qwen3.6-35b-a3b@q4_k_m"
-    },
-    {
       "type": "embedding",
-      "publisher": "nomic-ai",
-      "key": "text-embedding-nomic-embed-text-v1.5",
-      "display_name": "Nomic Embed Text v1.5",
+      "publisher": "embedco",
+      "key": "embedco/text-embed-v2",
+      "display_name": "Embed v2",
       "quantization": {
         "name": "Q4_K_M",
         "bits_per_weight": 4
       },
-      "size_bytes": 84106624,
+      "size_bytes": 78901234,
       "params_string": null,
       "loaded_instances": [],
       "max_context_length": 2048,

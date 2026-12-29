@@ -89,27 +89,27 @@ Item {
     })
     property var fakeLoaded: [
         {
-            identifier: "qwen/qwen3.8-27b", modelKey: "qwen/qwen3.8-27b", name: "Qwen3.8 27B",
-            status: "generating", queued: 3, contextLength: 128000, maxContext: 262144, parallel: 4,
-            sizeBytes: 17742040464, quant: "Q4_K_M", ttlMs: 3600000, lastUsedTime: Date.now() - 60000,
+            identifier: "solstice/solstice-8b", modelKey: "solstice/solstice-8b", name: "Solstice 8B",
+            status: "generating", queued: 3, contextLength: 65536, maxContext: 131072, parallel: 4,
+            sizeBytes: 5234567890, quant: "Q4_K_M", ttlMs: 3600000, lastUsedTime: Date.now() - 60000,
             live: true, pending: "", startedAt: 0
         },
         {
-            identifier: "google/gemma-4-12b-qat", modelKey: "google/gemma-4-12b-qat", name: "Gemma 4 12B QAT",
-            status: "processingPrompt", queued: 1, contextLength: 262144, maxContext: 262144, parallel: 2,
-            sizeBytes: 7151066820, quant: "Q4_0", ttlMs: 3600000, lastUsedTime: Date.now() - 60000,
+            identifier: "cobalt/cobalt-4b", modelKey: "cobalt/cobalt-4b", name: "Cobalt 4B",
+            status: "processingPrompt", queued: 1, contextLength: 131072, maxContext: 131072, parallel: 2,
+            sizeBytes: 2345678901, quant: "Q4_0", ttlMs: 3600000, lastUsedTime: Date.now() - 60000,
             live: true, pending: "", startedAt: 0
         },
         {
-            identifier: "text-embedding-mxbai-embed-large-v1", modelKey: "text-embedding-mxbai-embed-large-v1",
-            name: "Mxbai Embed Large v1", status: "idle", queued: 0, contextLength: 512, maxContext: 512,
-            parallel: 1, sizeBytes: 669604389, quant: "F16", ttlMs: 0, lastUsedTime: 0, live: true,
+            identifier: "embedco/text-embed-base", modelKey: "embedco/text-embed-base",
+            name: "Embed Base", status: "idle", queued: 0, contextLength: 512, maxContext: 512,
+            parallel: 1, sizeBytes: 456789012, quant: "F16", ttlMs: 0, lastUsedTime: 0, live: true,
             pending: "", startedAt: 0
         }
     ]
     property var fakeAvailable: [
-        { key: "qwen4-35b-a3b", name: "Qwen4 35B A3B UD", quant: "Q4_K_M", sizeBytes: 36970891808, maxContext: 1048576, type: "llm" },
-        { key: "text-embedding-embeddinggemma-300m", name: "Embeddinggemma 300M", quant: "Q8_0", sizeBytes: 333590944, maxContext: 2048, type: "embedding" }
+        { key: "lumen/lumen-14b-instruct", name: "Lumen 14B Instruct", quant: "Q4_K_M", sizeBytes: 9123456789, maxContext: 131072, type: "llm" },
+        { key: "embedco/text-embed-mini", name: "Embed Mini", quant: "Q8_0", sizeBytes: 123456789, maxContext: 2048, type: "embedding" }
     ]
 
     Timer {

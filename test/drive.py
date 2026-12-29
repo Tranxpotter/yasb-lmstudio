@@ -2,7 +2,7 @@
 """Drive the Wine desktop for UI tests: mock state, clicks, screenshots.
 
 Usage:
-  drive.py state '{"statuses": {"qwen/qwen3.8-27b": {"status": "generating"}}}'
+  drive.py state '{"statuses": {"solstice/solstice-8b": {"status": "generating"}}}'
   drive.py reset
   drive.py shot NAME
   drive.py click X Y
